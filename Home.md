@@ -1,1 +1,1 @@
-Phil is **way ** cooler than Marian!
+Phil is **way** cooler than Marian!
